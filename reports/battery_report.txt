@@ -1,0 +1,24 @@
+SMART EV BATTERY MANAGEMENT SYSTEM
+Battery telemetry analysis
+==========================================
+Samples analyzed: 360
+Time range: 0–3590 seconds
+Average voltage: 3.65 V
+Average current: 2.01 A
+Average state of charge: 59.21%
+Average temperature: 27.24 °C
+Overall battery status: CRITICAL
+
+Detected sample counts:
+  Overheating: 6
+  Low Voltage: 6
+  Over Voltage: 3
+  Low Soc: 2
+
+Generated charts:
+  voltage_monitoring.png
+  soc_monitoring.png
+  temperature_monitoring.png
+  current_monitoring.png
+
+Note: results are based on simulated telemetry and educational thresholds.

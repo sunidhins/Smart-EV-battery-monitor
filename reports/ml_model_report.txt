@@ -1,0 +1,14 @@
+SIMULATED BATTERY STATUS CLASSIFIER
+Accuracy: 1.0000
+
+              precision    recall  f1-score   support
+
+        SAFE       1.00      1.00      1.00        86
+     WARNING       1.00      1.00      1.00         1
+    CRITICAL       1.00      1.00      1.00         4
+
+    accuracy                           1.00        91
+   macro avg       1.00      1.00      1.00        91
+weighted avg       1.00      1.00      1.00        91
+
+Educational result only: target statuses are generated from the same safety thresholds.
